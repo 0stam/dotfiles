@@ -191,3 +191,9 @@ exec dbus-update-activation-environment --systemd WAYLAND_DISPLAY XDG_CURRENT_DE
 
 # 2. Start the graphical session target so portals can boot
 exec systemctl --user start sway-session.target
+
+# Touchpad settings: Tap to click and natural (intuitive) scrolling
+input type:touchpad {
+    tap enabled
+    natural_scroll enabled
+}
